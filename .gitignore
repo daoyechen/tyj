@@ -9,6 +9,9 @@
 *.djvu
 *.zip
 
+# 例外：正底本抽印件。底本只有这一份在自己手里，丢了要重跑整条链
+!04_packages/A_底本影印与录文/TY-A008_敦煌古医籍考释_辅行诀篇_印刷页115-137.pdf
+
 # 物料流水层：只跟踪 README、12_screening、15_catalog
 10_material/11_inbox/*
 !10_material/11_inbox/README.md
