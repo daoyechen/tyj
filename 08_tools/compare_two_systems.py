@@ -18,6 +18,16 @@ from extract_herbs import herbs
 from resolve_relative import BASE
 from extract_measures import measures
 
+# 药名归一化（据 T0301／T0302 回传，承接人判定，见 _herb_norm.json）
+try:
+    NORM = json.load(open("50_data/52_l1_assembly/_herb_norm.json", encoding="utf-8"))
+except Exception:
+    NORM = {}
+
+
+def norm_herbs(hs):
+    return [NORM.get(h, h) for h in hs]
+
 # 症状词表：两系表述差异大，取最小可辨单元
 SYMPTOMS = [
     "发热", "恶寒", "恶风", "汗出", "自汗", "无汗", "不汗出", "头痛", "头项强痛",
@@ -65,7 +75,7 @@ def main():
     def info(i):
         w = i["witnesses"][0]
         return {"id": i["id"], "fang": i["fang"], "pian": i["pian"], "page": w.get("page", ""),
-                "herbs": full_herbs(i),
+                "herbs": norm_herbs(full_herbs(i)),
                 "sym": hits(w.get("zhu", ""), SYMPTOMS),
                 "mth": hits(w.get("jian", ""), METHOD),
                 "ms": measures(w.get("jian", "")),

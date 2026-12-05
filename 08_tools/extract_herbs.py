@@ -13,9 +13,31 @@ PHRASES = ["刮去皮弦", "刮去皮", "熬黑研如泥", "熬黑", "研如泥"
 STOP = {"上", "右", "方", "味"}
 
 
+# 方后加减语的特征句式：「于X汤中加Y」「即于前方中加Y」「X汤中加Y」
+REL = re.compile(r"^(?:即)?于?[\u4e00-\u9fa5\u2460-\u2473]{0,8}?(?:汤|散|丸|方)?中?[，,]?加([\u4e00-\u9fa5]{2,6}?)(?=[一二三四五六七八九十百半两斤升合枚个分铢各，,\s]|$)")
+# 辅料／溶剂，不是药味
+EXCLUDE = {"烧热汤", "热汤", "井泉水", "泉水", "甘澜水", "麻沸汤", "白酨浆", "苦酒",
+           "清酒", "酢浆", "法醋", "醋", "蜜", "白蜜", "水"}
+
+
+def herbs_tail(s: str):
+    """相对方后面的完整组成（「…即是。葛根（四两）麻黄（三两）…」）。"""
+    return _herbs_body(s)
+
+
 def herbs(zu: str):
     if not zu:
         return []
+    return _herbs_body(zu)
+
+
+def _herbs_body(zu: str):
+    rel = REL.match(zu.strip())
+    if rel:
+        # 同一条里若还给了完整组成（如葛根加半夏汤），以完整组成为准
+        rest = zu[rel.end():]
+        tail = herbs_tail(rest) if rest else []
+        return tail if len(tail) > 1 else [rel.group(1)]
     # 分隔符有全角空格、半角空格两种，都要切
     s = zu.replace("\u3000", "｜").replace(" ", "｜")
     s = re.sub(r"[（(][^）)]*[）)]", "", s)          # 去括号注（炮炙法、性味）
@@ -38,7 +60,7 @@ def herbs(zu: str):
             if h2 == h or len(h2) < 2:
                 break
             h = h2
-        if h and h not in STOP and "方" not in h:
+        if h and len(h)>=2 and h not in STOP and "方" not in h and h not in EXCLUDE:
             out.append(h)
     return out
 
