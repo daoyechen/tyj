@@ -1,0 +1,41 @@
+{
+ "version": 1,
+ "project": "汤液经",
+ "abbr": "T",
+ "spaceId": "pyUeDFMDCeAfTvpCvTpao2",
+ "spaceName": "汤液经派发",
+ "batch": 4,
+ "batches": {
+  "1": {
+   "desc": "五脏系 51 方录文",
+   "dispatch": "",
+   "return": "",
+   "archive": ""
+  },
+  "2": {
+   "desc": "六经系 134 方录文",
+   "dispatch": "gKKzQdaVGUoIYdCNj0pPUK",
+   "return": "JiLB25KSHC9OWkLyRTFPUU",
+   "archive": "s3HuRd3xkV3WjTfEsobnfi"
+  },
+  "3": {
+   "desc": "药名归一化",
+   "dispatch": "7agq3dsydGkATb38dwUf15",
+   "return": "AhKRuxiFdciyQRBfJIhokR",
+   "archive": "CtdndnPq9Ys02SV7NTwKXK"
+  },
+  "4": {
+   "desc": "甲乙本异文表",
+   "dispatch": "LhSYQFjpvBvvrGqGfltl3q",
+   "return": "aY7KO6bUinVCVWnSMcI8hr",
+   "archive": "68AZ6r3Ty5asNJfTfJbwMg"
+  }
+ },
+ "archiveSub": {
+  "dispatch": "YAEgtpdCnuY7J2PO1bvs7T",
+  "return": "de9uzvtDtzd5M4jSRU0A0k",
+  "old": ""
+ },
+ "voided": [],
+ "updatedAt": "2026-12-06T01:45:00+08:00"
+}
