@@ -27,6 +27,23 @@ def footer_digits(png):
     finally:
         os.unlink(tmp)
 
+def header_ok(png, page):
+    """奇数页应见卷次「卷X」，偶数页应见书名「钩考」。OCR 噪声大，只作提示。"""
+    with tempfile.NamedTemporaryFile(suffix=".png", delete=False) as t:
+        tmp = t.name
+    subprocess.run(["magick", png, "-gravity", "North", "-crop", "100%x7%+0+0",
+                    "+repage", "-resize", "200%", tmp], check=True)
+    try:
+        r = subprocess.run(["tesseract", tmp, "stdout", "--psm", "7", "-l", "chi_sim"],
+                           capture_output=True, text=True)
+        txt = r.stdout.replace(" ", "").replace("\n", "")
+    finally:
+        os.unlink(tmp)
+    if page % 2 == 0:
+        return "钩考" in txt or "考" in txt, txt
+    return "卷" in txt, txt
+
+
 def main(root):
     bad = []
     total = 0
@@ -43,13 +60,31 @@ def main(root):
             got = footer_digits(os.path.join(pdir, f))
             if got != want:
                 bad.append((d, f, want, got))
-    print(f"检查 {total} 页")
+    print(f"检查 {total} 页（页脚）")
     if bad:
         print(f"✗ {len(bad)} 页页脚不符：")
         for d, f, w, g in bad[:20]:
             print(f"  {d}/{f} 期望 {w} 实得 {g or '(空)'}")
         return 1
     print("✓ 全部页脚与文件名一致")
+
+    # 页眉抽查：每包首页
+    print("\n页眉抽查（每包首页，奇=卷次 偶=书名）：")
+    hbad = 0
+    for d in sorted(os.listdir(root)):
+        pdir = os.path.join(root, d, "图")
+        if not os.path.isdir(pdir):
+            continue
+        first = sorted(f for f in os.listdir(pdir) if f.startswith("印刷页"))[0]
+        page = int(re.match(r"印刷页(\d{3})", first).group(1))
+        ok, txt = header_ok(os.path.join(pdir, first), page)
+        want = "书名(钩考)" if page % 2 == 0 else "卷次(卷X)"
+        mark = "✓" if ok else "?"
+        if not ok:
+            hbad += 1
+        print(f"  {mark} {d} p{page} 期望{want} | OCR读到: {txt[:24] or '(空)'}")
+    if hbad:
+        print(f"  注：{hbad} 包页眉 OCR 未读出，OCR 对竖排小字不可靠，以人眼核为准")
     return 0
 
 if __name__ == "__main__":
