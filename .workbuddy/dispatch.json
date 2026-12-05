@@ -4,7 +4,7 @@
  "abbr": "T",
  "spaceId": "pyUeDFMDCeAfTvpCvTpao2",
  "spaceName": "汤液经派发",
- "batch": 4,
+ "batch": 5,
  "batches": {
   "1": {
    "desc": "五脏系 51 方录文",
@@ -29,6 +29,12 @@
    "dispatch": "LhSYQFjpvBvvrGqGfltl3q",
    "return": "aY7KO6bUinVCVWnSMcI8hr",
    "archive": "68AZ6r3Ty5asNJfTfJbwMg"
+  },
+  "5": {
+   "desc": "底本注疏摘录",
+   "dispatch": "lsBsAkRkyQCSVQVXm1VYwC",
+   "return": "Qutf1MNdjFEPSGdKKr8jXK",
+   "archive": ""
   }
  },
  "archiveSub": {
