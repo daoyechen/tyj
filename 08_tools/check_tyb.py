@@ -92,6 +92,15 @@ def main(path="50_data/52_l1_assembly/tyb.json"):
                 errors.append(f"{tid}: 见证 evidence 非法 {w.get('evidence')!r}")
             if not w.get("page") and not w.get("line"):
                 warns.append(f"{tid}: 见证无页无行，出处不完整")
+            # 有正文者：分段三件须齐，且与 text 不矛盾
+            parts = [w.get(k) or "" for k in ("zu", "jian", "zhu")]
+            if any(parts) and not all(parts):
+                miss = [k for k, v in zip(("zu", "jian", "zhu"), parts) if not v]
+                warns.append(f"{tid}: 正文分段不全，缺 {miss}")
+            if any(parts) and w.get("text"):
+                joined = "／".join(v for v in parts if v)
+                if joined != w.get("text"):
+                    errors.append(f"{tid}: text 与 zu/jian/zhu 拼接不一致")
 
     # 4. 方名带问号/待核者，attr 必须是存疑
     for it in items:
