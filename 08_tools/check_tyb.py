@@ -15,7 +15,7 @@ from collections import Counter
 REQUIRED = ["id", "fang", "alias", "sys", "pian", "attr", "status", "witnesses", "parallel", "note"]
 SYS = {"五脏", "六经", "两系"}
 ATTR = {"经法引文", "陶撰", "增订", "存疑"}
-STATUS = {"候选", "采录", "剔出"}
+STATUS = {"候选", "采录", "退改中", "剔出"}
 EVIDENCE = {"A", "B", "C"}
 
 # 各篇应有的方数（据《辅行诀》底本篇目，见 01_skeleton/骨架结构/辅行诀_篇目结构.md）
