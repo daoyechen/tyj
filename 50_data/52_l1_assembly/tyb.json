@@ -1,0 +1,1004 @@
+{
+  "meta": {
+    "schema": "tyb/0.1",
+    "updated": "2026-12-05",
+    "ruler": "06_rulings/01_骨架口径_多本并置.md",
+    "unit": "一首方 = 一个 TYB",
+    "note": "本文件只放骨架与见证，不放正文全文。text 字段暂空者标 status=候选，待逐条对书影补。",
+    "sys_enum": [
+      "五脏",
+      "六经",
+      "两系"
+    ],
+    "attr_enum": [
+      "经法引文",
+      "陶撰",
+      "增订",
+      "存疑"
+    ],
+    "status_enum": [
+      "候选",
+      "采录",
+      "剔出"
+    ],
+    "evidence_enum": [
+      "A",
+      "B",
+      "C"
+    ],
+    "numbering_note": "2026-12-05 首次定号：按篇序排列，占位条一并占号。此后再改号须留 n_map。"
+  },
+  "items": [
+    {
+      "id": "TYB-001",
+      "fang": "小泻肝汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨肝脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "117",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。正文未录。"
+    },
+    {
+      "id": "TYB-002",
+      "fang": "大泻肝汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨肝脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "117",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-003",
+      "fang": "小补肝汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨肝脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "117",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-004",
+      "fang": "大补肝汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨肝脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "118",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-005",
+      "fang": "小泻心汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨心脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "119",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。与 TYB-009 同名不同方，靠 pian 区分。"
+    },
+    {
+      "id": "TYB-006",
+      "fang": "大泻心汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨心脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "119",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。与 TYB-010 同名不同方。"
+    },
+    {
+      "id": "TYB-007",
+      "fang": "小补心汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨心脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "119",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。与 TYB-011 同名不同方。"
+    },
+    {
+      "id": "TYB-008",
+      "fang": "大补心汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨心脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "119",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。与 TYB-012 同名不同方。"
+    },
+    {
+      "id": "TYB-009",
+      "fang": "小泻心汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "又心胞病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "120",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "第二组同名方。主治「治胸痹支满，心中跳动不安者方」，与 TYB-005 主治不同。"
+    },
+    {
+      "id": "TYB-010",
+      "fang": "大泻心汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "又心胞病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "120",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "第二组同名方。主治「治心中怔忡不安，胸膺痞懑，口中苦，舌上生疮……」。"
+    },
+    {
+      "id": "TYB-011",
+      "fang": "小补心汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "又心胞病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "120",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "第二组同名方。主治「治血气虚少，心中动悸，时悲泣，烦躁……」。"
+    },
+    {
+      "id": "TYB-012",
+      "fang": "大补心汤？",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "又心胞病方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "未亲见。据篇例推名，页末未见，疑在印刷页 121 首。补名须对书影。"
+    },
+    {
+      "id": "TYB-013",
+      "fang": "小泻脾汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨脾脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "121",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-014",
+      "fang": "大泻脾汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨脾脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "122",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-015",
+      "fang": "小补脾汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨脾脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "122",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-016",
+      "fang": "大补脾汤？",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨脾脏病证文并方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "未亲见。据篇例推名，须对书影。"
+    },
+    {
+      "id": "TYB-017",
+      "fang": "小泻肺汤？",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨肺脏病证文并方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "未亲见。据篇例推名，须对书影。"
+    },
+    {
+      "id": "TYB-018",
+      "fang": "大泻肺汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨肺脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "123",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-019",
+      "fang": "小补肺汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨肺脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "123",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-020",
+      "fang": "大补肺汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨肺脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "124",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-021",
+      "fang": "小泻肾汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨肾脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "125",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-022",
+      "fang": "大泻肾汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨肾脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "125",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-023",
+      "fang": "小补肾汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨肾脏病证文并方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "125",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-024",
+      "fang": "大补肾汤？",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "辨肾脏病证文并方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "未亲见。据篇例推名，须对书影。"
+    },
+    {
+      "id": "TYB-025",
+      "fang": "泻肺汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "救诸病误治方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "126",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。与 TYB-018 大泻肺汤不同方，靠 pian 区分。"
+    },
+    {
+      "id": "TYB-026",
+      "fang": "泻肾汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "救诸病误治方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "126",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-027",
+      "fang": "方名待核",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "救诸病误治方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "位置占位：此篇应有方而尚未亲见其方名，须对书影补。不据篇例拟名。"
+    },
+    {
+      "id": "TYB-028",
+      "fang": "方名待核",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "救诸病误治方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "位置占位：此篇应有方而尚未亲见其方名，须对书影补。不据篇例拟名。"
+    },
+    {
+      "id": "TYB-029",
+      "fang": "方名待核",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "救诸病误治方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "位置占位：此篇应有方而尚未亲见其方名，须对书影补。不据篇例拟名。"
+    },
+    {
+      "id": "TYB-030",
+      "fang": "调中补心汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "救诸劳损病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "127",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-031",
+      "fang": "宁气补肺汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "救诸劳损病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "128",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-032",
+      "fang": "固元补肾汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "救诸劳损病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "128",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-033",
+      "fang": "方名待核",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "救诸劳损病方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "位置占位：此篇应有方而尚未亲见其方名，须对书影补。不据篇例拟名。"
+    },
+    {
+      "id": "TYB-034",
+      "fang": "方名待核",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "救诸劳损病方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "位置占位：此篇应有方而尚未亲见其方名，须对书影补。不据篇例拟名。"
+    },
+    {
+      "id": "TYB-035",
+      "fang": "小阳旦汤",
+      "alias": [
+        "桂枝汤（同方候选）"
+      ],
+      "sys": "五脏",
+      "pian": "外感天行病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "132",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [
+        {
+          "ref": "SH-12",
+          "project": "伤寒杂病论",
+          "relation": "同方候选"
+        }
+      ],
+      "note": "方名亲见。与《伤寒论》桂枝汤的关系未经论证，只标候选。"
+    },
+    {
+      "id": "TYB-036",
+      "fang": "大阳旦汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "外感天行病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "132",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-037",
+      "fang": "小阴旦汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "外感天行病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "132",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-038",
+      "fang": "大阴旦汤",
+      "alias": [
+        "小柴胡汤（同方候选）"
+      ],
+      "sys": "五脏",
+      "pian": "外感天行病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "133",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-039",
+      "fang": "小青龙汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "外感天行病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "133",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [
+        {
+          "ref": "SH-40",
+          "project": "伤寒杂病论",
+          "relation": "同名方，关系待核"
+        }
+      ],
+      "note": "方名亲见。与《伤寒论》小青龙汤同名，但本处属「天行病」篇，须核组成再判。"
+    },
+    {
+      "id": "TYB-040",
+      "fang": "大青龙汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "外感天行病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "133",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [
+        {
+          "ref": "SH-38",
+          "project": "伤寒杂病论",
+          "relation": "同名方，关系待核"
+        }
+      ],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-041",
+      "fang": "小白虎汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "外感天行病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "133",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-042",
+      "fang": "小朱鸟汤",
+      "alias": [
+        "黄连阿胶汤（同方候选）"
+      ],
+      "sys": "五脏",
+      "pian": "外感天行病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "133",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-043",
+      "fang": "大朱鸟汤",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "外感天行病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "133",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。"
+    },
+    {
+      "id": "TYB-044",
+      "fang": "小玄武汤",
+      "alias": [
+        "真武汤（同方候选）"
+      ],
+      "sys": "五脏",
+      "pian": "外感天行病方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "134",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "方名亲见。底本【校注】记「玄武」避宋讳改「真武」，故与真武汤的关系须核。"
+    },
+    {
+      "id": "TYB-045",
+      "fang": "方名待核",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "外感天行病方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "位置占位：此篇应有方而尚未亲见其方名，须对书影补。不据篇例拟名。"
+    },
+    {
+      "id": "TYB-046",
+      "fang": "方名待核",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "外感天行病方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "位置占位：此篇应有方而尚未亲见其方名，须对书影补。不据篇例拟名。"
+    },
+    {
+      "id": "TYB-047",
+      "fang": "点眼以通肝气",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "治中恶卒死方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "136",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "外治法，非汤方。原书按方计，故立项。"
+    },
+    {
+      "id": "TYB-048",
+      "fang": "熨耳以通肾气",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "治中恶卒死方",
+      "attr": "经法引文",
+      "status": "候选",
+      "witnesses": [
+        {
+          "ty": "TY-B001",
+          "base": "敦煌古医籍考释",
+          "page": "137",
+          "line": "",
+          "text": "",
+          "evidence": "B"
+        }
+      ],
+      "parallel": [],
+      "note": "外治法。"
+    },
+    {
+      "id": "TYB-049",
+      "fang": "方名待核",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "治中恶卒死方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "位置占位：此篇应有方而尚未亲见其方名，须对书影补。不据篇例拟名。"
+    },
+    {
+      "id": "TYB-050",
+      "fang": "方名待核",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "治中恶卒死方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "位置占位：此篇应有方而尚未亲见其方名，须对书影补。不据篇例拟名。"
+    },
+    {
+      "id": "TYB-051",
+      "fang": "方名待核",
+      "alias": [],
+      "sys": "五脏",
+      "pian": "治中恶卒死方",
+      "attr": "存疑",
+      "status": "候选",
+      "witnesses": [],
+      "parallel": [],
+      "note": "位置占位：此篇应有方而尚未亲见其方名，须对书影补。不据篇例拟名。"
+    }
+  ]
+}
