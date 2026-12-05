@@ -19,7 +19,7 @@ STATUS = {"候选", "采录", "剔出"}
 EVIDENCE = {"A", "B", "C"}
 
 # 各篇应有的方数（据《辅行诀》底本篇目，见 01_skeleton/骨架结构/辅行诀_篇目结构.md）
-PIAN_EXPECT = {
+PIAN_EXPECT_WZ = {
     "辨肝脏病证文并方": 4,
     "辨心脏病证文并方": 4,
     "又心胞病方": 4,
@@ -30,6 +30,25 @@ PIAN_EXPECT = {
     "救诸劳损病方": 5,
     "外感天行病方": 12,
     "治中恶卒死方": 5,
+}
+
+# 六经系各篇应有方数（据《汤液经钩考》目录，见 01_skeleton/骨架结构/汤液经钩考_篇目结构.md）
+PIAN_EXPECT_LJ = {
+    "卷一·太阳病证论第一": 0, "卷一·阳明病证论第二": 0, "卷一·少阳病证论第三": 0,
+    "卷一·太阴病证论第四": 0, "卷一·少阴病证论第五": 0, "卷一·厥阴病证论第六": 0,
+    "卷二·病不可发汗证第七": 4, "卷二·病可发汗证第八": 11, "卷二·发汗以后证第九": 14,
+    "卷三·病不可吐可吐吐后证第十": 2, "卷三·病不可下证第十一": 1, "卷三·病可下证第十二": 3,
+    "卷三·发汗吐下后证第十三（附差后劳复阴阳易）": 19,
+    "卷四·结胸痞第十四（附颈项强）": 13, "卷四·腹痛第十五（附宿食）": 5,
+    "卷四·呕吐哕第十六": 5, "卷四·吐利第十七": 5, "卷四·下利第十八": 8,
+    "卷五·下利便脓血第十九": 1, "卷五·火邪清血第二十": 3, "卷五·气上撞第二十一": 2,
+    "卷五·心下悸第二十二": 4, "卷五·消渴第二十三": 2, "卷五·衄第二十四": 0,
+    "卷五·如疟第二十五": 2, "卷五·热入血室第二十六": 0,
+    "卷六·发狂喜忘瘀血第二十七": 4, "卷六·发黄第二十八": 3, "卷六·中湿第二十九": 6,
+    "卷六·风水皮水黄汗肺胀第三十": 8, "卷六·中暍第三十一": 1,
+    "卷六·刚痉柔痉项背强第三十二": 2, "卷六·咽痛第三十三": 6,
+    "卷末·辨脉法": 0, "卷末·平脉法上": 0, "卷末·平脉法下": 0,
+    "附录·辨中风伤寒温病": 0, "附录·论方药分量": 0, "跋·跋": 0,
 }
 
 
@@ -108,19 +127,30 @@ def main(path="50_data/52_l1_assembly/tyb.json"):
         if ("？" in fang or fang == "方名待核") and it.get("attr") != "存疑":
             errors.append(f"{it.get('id')}: 方名未定（{fang}）但 attr={it.get('attr')}，应为「存疑」")
 
-    # 5. 同篇同名方，必须靠不同 id 分开（这是允许的，但要报告）
+    # 5. 同篇同名方：真重复是错；互见条（专辑本注明「互见」「方见下篇」）合法
     same_pian = Counter((it.get("pian"), it.get("fang")) for it in items if it.get("fang") != "方名待核")
     for (pian, fang), n in same_pian.items():
-        if n > 1:
-            errors.append(f"同篇重名方: {pian} / {fang} 出现 {n} 次")
+        if n <= 1:
+            continue
+        group = [it for it in items if it.get("pian") == pian and it.get("fang") == fang]
+        hujian = [it for it in group
+                  if "互见" in (it.get("note") or "")
+                  or any("互见" in (a or "") for a in it.get("alias") or [])]
+        if not hujian:
+            errors.append(f"同篇重名方: {pian} / {fang} 出现 {n} 次，且无「互见」标注")
+        elif len(hujian) >= n:
+            errors.append(f"同篇重名方: {pian} / {fang} 全部标为互见，至少须有一条正文")
+        else:
+            warns.append(f"同篇同名（含互见条）: {pian} / {fang} 共 {n} 条，其中互见 {len(hujian)} 条")
 
-    # 6. 各篇方数
+    # 6. 各篇方数（两系分开校）
+    expect = dict(PIAN_EXPECT_WZ); expect.update(PIAN_EXPECT_LJ)
     got = Counter(it.get("pian") for it in items)
-    for pian, want in PIAN_EXPECT.items():
+    for pian, want in expect.items():
         if got.get(pian, 0) != want:
             errors.append(f"篇「{pian}」应有 {want} 方，实有 {got.get(pian, 0)}")
     for pian in got:
-        if pian not in PIAN_EXPECT:
+        if pian not in expect:
             warns.append(f"未登记篇名: {pian}")
 
     # 7. 跨篇同名方（正常，但需知晓）
@@ -137,8 +167,10 @@ def main(path="50_data/52_l1_assembly/tyb.json"):
 
     # 报告
     print(f"文件: {path}")
+    sysc = Counter(i.get("sys") for i in items)
     print(f"条数: {len(items)}  |  有见证: {sum(1 for i in items if i.get('witnesses'))}"
           f"  |  待补: {sum(1 for i in items if not i.get('witnesses'))}")
+    print(f"按系: {dict(sysc)}")
     print(f"篇数: {len(got)}  |  跨篇同名: {cross or '无'}")
     if warns:
         print(f"\n提示 {len(warns)} 条：")
