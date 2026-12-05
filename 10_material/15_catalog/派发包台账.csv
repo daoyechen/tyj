@@ -1,0 +1,10 @@
+包号,描述,篇,印刷页段,方数,TYB范围,源件SHA256,包文件,状态,备注
+TYJ-P01,肝篇录文,辨肝脏病证文并方,116-118,4,TYB-001～004,98ee721dbea0b9eb813d5b4aaf6b203c2b25a6f99557d2ea0a8d21ae26bbcaa8,TYJ-P01_肝篇.zip,已回,样板包，项目方已自录并回填
+TYJ-P02,心篇录文,辨心脏病证文并方,118-120,4,TYB-005～008,98ee721dbea0b9eb813d5b4aaf6b203c2b25a6f99557d2ea0a8d21ae26bbcaa8,TYJ-P02_心篇.zip,在途,
+TYJ-P03,心胞篇录文,又心胞病方,120-121,4,TYB-009～012,98ee721dbea0b9eb813d5b4aaf6b203c2b25a6f99557d2ea0a8d21ae26bbcaa8,TYJ-P03_心胞篇.zip,在途,
+TYJ-P04,脾篇录文,辨脾脏病证文并方,121-123,4,TYB-013～016,98ee721dbea0b9eb813d5b4aaf6b203c2b25a6f99557d2ea0a8d21ae26bbcaa8,TYJ-P04_脾篇.zip,在途,
+TYJ-P05,肺篇录文,辨肺脏病证文并方,123-124,4,TYB-017～020,98ee721dbea0b9eb813d5b4aaf6b203c2b25a6f99557d2ea0a8d21ae26bbcaa8,TYJ-P05_肺篇.zip,在途,
+TYJ-P06,肾篇录文,辨肾脏病证文并方,124-126,4,TYB-021～024,98ee721dbea0b9eb813d5b4aaf6b203c2b25a6f99557d2ea0a8d21ae26bbcaa8,TYJ-P06_肾篇.zip,在途,
+TYJ-P07,误治劳损录文,救诸病误治方＋救诸劳损病方,126-129,10,TYB-025～034,98ee721dbea0b9eb813d5b4aaf6b203c2b25a6f99557d2ea0a8d21ae26bbcaa8,TYJ-P07_误治劳损.zip,在途,
+TYJ-P08,二旦六神录文,外感天行病方,132-134,12,TYB-035～046,98ee721dbea0b9eb813d5b4aaf6b203c2b25a6f99557d2ea0a8d21ae26bbcaa8,TYJ-P08_二旦六神.zip,在途,
+TYJ-P09,卒死方录文,治中恶卒死方,135-137,5,TYB-047～051,98ee721dbea0b9eb813d5b4aaf6b203c2b25a6f99557d2ea0a8d21ae26bbcaa8,TYJ-P09_卒死.zip,在途,
