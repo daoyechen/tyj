@@ -34,7 +34,14 @@
    "desc": "底本注疏摘录",
    "dispatch": "lsBsAkRkyQCSVQVXm1VYwC",
    "return": "Qutf1MNdjFEPSGdKKr8jXK",
-   "archive": ""
+   "archive": "B6y7zltq37o8yMaeVjIvWK",
+   "issued": [
+    "T0501",
+    "T0502",
+    "T0503",
+    "T0504",
+    "T0505"
+   ]
   }
  },
  "archiveSub": {
@@ -42,6 +49,37 @@
   "return": "de9uzvtDtzd5M4jSRU0A0k",
   "old": ""
  },
- "voided": [],
+ "voided": [
+  {
+   "no": "T0321",
+   "reason": "包号排错：第五批误用第三批号段",
+   "replacedBy": "T0501",
+   "date": "2026-12-06"
+  },
+  {
+   "no": "T0322",
+   "reason": "同上",
+   "replacedBy": "T0502",
+   "date": "2026-12-06"
+  },
+  {
+   "no": "T0323",
+   "reason": "同上",
+   "replacedBy": "T0503",
+   "date": "2026-12-06"
+  },
+  {
+   "no": "T0324",
+   "reason": "同上",
+   "replacedBy": "T0504",
+   "date": "2026-12-06"
+  },
+  {
+   "no": "T0325",
+   "reason": "同上",
+   "replacedBy": "T0505",
+   "date": "2026-12-06"
+  }
+ ],
  "updatedAt": "2026-12-06T01:45:00+08:00"
 }
