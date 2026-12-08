@@ -4,7 +4,7 @@
  "abbr": "T",
  "spaceId": "pyUeDFMDCeAfTvpCvTpao2",
  "spaceName": "汤液经派发",
- "batch": 6,
+ "batch": 7,
  "batches": {
   "1": {
    "desc": "五脏系 51 方录文",
@@ -92,7 +92,25 @@
    ],
    "archiveSub": {
     "dispatch": "e4qZvl6VEuhBCyqQiy5Ezp",
-    "return": "pgjGNxSzGvo1jb6KiPyYsG"
+    "return": "pgjGNxSzGvo1jb6KiPyYsG",
+    "old": null
+   }
+  },
+  "7": {
+   "desc": "钩考续批：卷首两序 + 卷一 + 卷末 + 附录（注疏摘录）",
+   "dispatch": "uRnh90PK7cVMhv6O2lbo90",
+   "return": "ucLxSqLVSgSmt1PWDjMpyx",
+   "archive": "rSRNHFhGI24LmhTmwLrATU",
+   "issued": [
+    "T0701",
+    "T0702",
+    "T0703",
+    "T0704"
+   ],
+   "archiveSub": {
+    "dispatch": "1RhjTawjIKnQ8tpwfjVSnh",
+    "return": "gWpQm6YAR4egDxAqOML7sb",
+    "old": "h8RCVeeMn6NQtIwx3XW77T"
    }
   }
  },
@@ -128,5 +146,5 @@
    "date": "2026-12-06"
   }
  ],
- "updatedAt": "2026-12-06T01:45:00+08:00"
+ "updatedAt": "2026-12-08T23:55:00+08:00"
 }
