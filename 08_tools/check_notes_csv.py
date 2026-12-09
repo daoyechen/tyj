@@ -71,8 +71,8 @@ def main():
     ap.add_argument("csv", help="交付_<包号>.csv 路径")
     ap.add_argument("--range", dest="rng", default="",
                     help="本包页范围，如 1-32；给了就查页码是否越界")
-    ap.add_argument("--book", default="汤液经钩考",
-                    help="印刷页列必须带的书名，默认「汤液经钩考」")
+    ap.add_argument("--book", default="",
+                    help="印刷页列必须带的书名；不填则不查书名（换书时不填，别沿用旧书名）")
     ap.add_argument("--no-range", action="store_true", help="不查页范围")
     ap.add_argument("--allow-empty", action="store_true", help="允许空表")
     a = ap.parse_args()
