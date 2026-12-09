@@ -4,7 +4,7 @@
  "abbr": "T",
  "spaceId": "pyUeDFMDCeAfTvpCvTpao2",
  "spaceName": "汤液经派发",
- "batch": 7,
+ "batch": 8,
  "batches": {
   "1": {
    "desc": "五脏系 51 方录文",
@@ -112,6 +112,24 @@
     "return": "gWpQm6YAR4egDxAqOML7sb",
     "old": "h8RCVeeMn6NQtIwx3XW77T"
    }
+  },
+  "8": {
+   "desc": "考次汤液经（刘民叔考次本 TY-D011）注疏摘录：卷首+卷一至卷六+卷末附录，131页",
+   "dispatch": "XVK6GhDSMhjEGr6kGzz1N2",
+   "return": "ehD0YyndIdhXwCto14yZlr",
+   "archive": "RfN8w8mSnuiuv0ZhwH9EEm",
+   "issued": [
+    "T0801",
+    "T0802",
+    "T0803",
+    "T0804",
+    "T0805"
+   ],
+   "archiveSub": {
+    "dispatch": "LRyK58B70dv5vR8Jgtc4gk",
+    "return": "seCAp1ncDWznBzMWLz2CQo",
+    "old": "uo9mKisSjzzqeTKIfRWHyw"
+   }
   }
  },
  "voided": [
@@ -146,5 +164,5 @@
    "date": "2026-12-06"
   }
  ],
- "updatedAt": "2026-12-08T23:55:00+08:00"
+ "updatedAt": "2026-12-09T11:15:00+08:00"
 }
