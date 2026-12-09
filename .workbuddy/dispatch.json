@@ -4,7 +4,7 @@
  "abbr": "T",
  "spaceId": "pyUeDFMDCeAfTvpCvTpao2",
  "spaceName": "汤液经派发",
- "batch": 8,
+ "batch": 9,
  "batches": {
   "1": {
    "desc": "五脏系 51 方录文",
@@ -130,6 +130,27 @@
     "return": "seCAp1ncDWznBzMWLz2CQo",
     "old": "uo9mKisSjzzqeTKIfRWHyw"
    }
+  },
+  "9": {
+   "desc": "两书两任务：王雪苔辅行诀校注考证注疏摘录（T0901-0904）＋钩考×1948排印本篇目对校（T0905-0908）",
+   "dispatch": "VzdPnmpt7uZ46V2mZCOsaN",
+   "return": "IfWwi8csvb85rBo7mQ2uCx",
+   "archive": "FJrDusob1ORCiT4D1RjSLh",
+   "issued": [
+    "T0901",
+    "T0902",
+    "T0903",
+    "T0904",
+    "T0905",
+    "T0906",
+    "T0907",
+    "T0908"
+   ],
+   "archiveSub": {
+    "dispatch": "wgbciYOolh0Ft6JJKuMvq2",
+    "return": "5P6TzYElH5so8vxIwPZwyN",
+    "old": "5FSDYlIQWZFq9b4r6WvZv0"
+   }
   }
  },
  "voided": [
@@ -164,5 +185,5 @@
    "date": "2026-12-06"
   }
  ],
- "updatedAt": "2026-12-09T11:15:00+08:00"
+ "updatedAt": "2026-12-10T02:20:00+08:00"
 }
