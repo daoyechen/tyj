@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>汤液经 · 对照读本</title>
+<style>
+:root{
+  --paper:#fbf8f1; --ink:#26221c; --ink2:#5b5347; --ink3:#8a8070;
+  --line:#e2dacb; --accent:#8c2f1e; --accent2:#1f4e46; --chip:#efe8da;
+  --maxw:880px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink)}
+body{font-family:"Songti SC","Source Han Serif SC","Noto Serif CJK SC",STSong,serif;line-height:1.9;-webkit-font-smoothing:antialiased}
+a{color:var(--accent2)}
+/* 顶栏 */
+header{position:sticky;top:0;z-index:30;background:rgba(251,248,241,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.hd{max-width:1180px;margin:0 auto;padding:10px 18px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-size:19px;letter-spacing:.14em;color:var(--accent);font-weight:600;white-space:nowrap}
+.brand small{font-size:11px;letter-spacing:.08em;color:var(--ink3);margin-left:8px;font-weight:400}
+.tabs{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.tab{border:1px solid var(--line);background:transparent;color:var(--ink2);padding:4px 12px;border-radius:2px;cursor:pointer;font:inherit;font-size:13.5px}
+.tab.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.stat{font-size:12px;color:var(--ink3);letter-spacing:.04em}
+/* 布局 */
+.wrap{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:230px minmax(0,1fr);gap:28px;padding:18px}
+nav.toc{position:sticky;top:64px;align-self:start;max-height:calc(100vh - 80px);overflow:auto;font-size:13.5px;border-right:1px solid var(--line);padding-right:12px}
+nav.toc h4{margin:10px 0 6px;font-size:12px;color:var(--ink3);letter-spacing:.12em;font-weight:500}
+nav.toc a{display:block;padding:3px 0;color:var(--ink2);text-decoration:none;border-left:2px solid transparent;padding-left:8px}
+nav.toc a:hover{color:var(--accent);border-left-color:var(--accent)}
+nav.toc .cnt{color:var(--ink3);font-size:11.5px;margin-left:4px}
+main{max-width:var(--maxw)}
+/* 篇 */
+.pian{margin:0 0 46px}
+.pian>h2{font-size:22px;margin:34px 0 4px;letter-spacing:.06em;font-weight:600;border-bottom:2px solid var(--ink);padding-bottom:6px;scroll-margin-top:70px}
+.pian .meta{font-size:12.5px;color:var(--ink3);margin:6px 0 18px;display:flex;gap:14px;flex-wrap:wrap}
+.fang{margin:0 0 30px;padding:0 0 4px;border-bottom:1px dashed var(--line)}
+.fang h3{margin:18px 0 2px;font-size:18px;letter-spacing:.05em;font-weight:600}
+.fang h3 .id{font-size:11px;color:var(--ink3);letter-spacing:.06em;font-weight:400;margin-left:8px}
+.zhu{color:var(--ink2);margin:6px 0 10px;font-size:15px}
+.herbs{margin:8px 0 6px;display:flex;flex-wrap:wrap;gap:6px}
+.herb{background:var(--chip);border-radius:2px;padding:1px 8px;font-size:13.5px;color:var(--ink2)}
+.zu{background:#f5efe2;border-left:3px solid #d9c9a8;padding:8px 12px;margin:8px 0;font-size:15.5px;letter-spacing:.03em}
+.jian{font-size:14.5px;color:var(--ink2);margin:4px 0}
+.block{margin:8px 0;font-size:14px}
+.block b{color:var(--accent);font-weight:600;letter-spacing:.08em;font-size:12.5px;margin-right:6px}
+.yiwen{background:#fdf4ef;border-left:3px solid #c98b7a;padding:6px 12px;font-size:13.8px;color:var(--ink2)}
+details.note{margin:8px 0 0}
+details.note summary{cursor:pointer;font-size:13px;color:var(--accent2);letter-spacing:.06em}
+details.note ol{margin:8px 0 6px 0;padding-left:22px;font-size:13.8px}
+details.note li{margin:6px 0;color:var(--ink2)}
+details.note li .tag{font-size:11px;color:var(--ink3);border:1px solid var(--line);padding:0 5px;margin-right:6px;border-radius:2px}
+details.note li .kw{color:var(--accent)}
+/* 表 */
+table{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0 26px}
+th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:#f3ecdd;font-weight:600;color:var(--ink2);font-size:12.5px;letter-spacing:.06em;position:sticky;top:0}
+tr:hover td{background:#faf5ea}
+.t-on{color:var(--accent)}.t-off{color:var(--ink3)}
+/* 工具条 */
+.toolbar{display:flex;gap:10px;align-items:center;margin:6px 0 16px;flex-wrap:wrap}
+input[type=search],select{font:inherit;font-size:14px;padding:5px 10px;border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:2px}
+input[type=search]{min-width:260px}
+.hint{font-size:12.5px;color:var(--ink3)}
+.hidden{display:none!important}
+@media(max-width:900px){.wrap{grid-template-columns:1fr;padding:12px}nav.toc{position:static;border:0;max-height:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="hd">
+    <div class="brand">汤液经 · 对照读本<small>辑佚文本 · 供对读</small></div>
+    <div class="stat" id="stat"></div>
+    <div class="tabs">
+      <button class="tab on" data-view="read">读本</button>
+      <button class="tab" data-view="cmp">同方对照</button>
+      <button class="tab" data-view="notes">注疏</button>
+      <button class="tab" data-view="herbs">药名</button>
+      <button class="tab" data-view="about">说明</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <nav class="toc" id="toc"></nav>
+  <main id="main"></main>
+</div>
+
+<script>
+const D = /*__DATA__*/;
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+/* ---------- 索引 ---------- */
+const notesByPian = {};
+D.notes.forEach(n => {
+  const key = n.pianKey || (n.sec || '').split('／')[0];
+  (notesByPian[key] = notesByPian[key] || []).push(n);
+});
+const notesByFang = {};
+D.fangs.forEach(f => {
+  notesByFang[f.id] = D.notes.filter(n => (n.sec || '').includes(f.name) && f.name.length >= 3);
+});
+const yiwenByFang = {};
+D.yiwen.forEach(y => { (yiwenByFang[y.id] = yiwenByFang[y.id] || []).push(y); });
+const herbMap = {};
+D.herbs.forEach(h => { herbMap[h['方文用字']] = h; });
+
+$('#stat').textContent = `${D.fangs.length} 方 · ${D.pians.length} 篇 · ${D.notes.length} 条注疏 · ${D.yiwen.length} 条异文`;
+
+/* ---------- 视图：读本 ---------- */
+function renderRead(){
+  const toc = D.pians.map(p =>
+    `<a href="#p-${encodeURIComponent(p.name)}">${esc(p.name)}<span class="cnt">${p.count}</span></a>`).join('');
+  $('#toc').innerHTML = `<h4>目录 · 五官系与六经系</h4>${toc}`;
+
+  let h = `<div class="toolbar">
+    <select id="sysFilter">
+      <option value="">全部（${D.fangs.length} 方）</option>
+      <option value="五脏">五脏系（51 方）</option>
+      <option value="六经">六经系（134 方）</option>
+    </select>
+    <input type="search" id="q" placeholder="搜方名、药名、主治…">
+    <span class="hint">正文为辑佚文本；组成、煎法照原书影，注疏另藏</span>
+  </div><div id="book"></div>`;
+  $('#main').innerHTML = h;
+  drawBook('');
+  $('#sysFilter').onchange = e => drawBook(e.target.value, $('#q').value);
+  $('#q').oninput = e => drawBook($('#sysFilter').value, e.target.value);
+}
+
+function drawBook(sys, q){
+  q = (q || '').trim();
+  const groups = D.pians.filter(p => !sys || p.sys === sys);
+  let h = '';
+  groups.forEach(p => {
+    let fl = D.fangs.filter(f => f.pian === p.name);
+    if (q) fl = fl.filter(f => (f.name + f.zu + f.zhu + f.jian).includes(q));
+    if (!fl.length && q) return;
+    const pn = (notesByPian[p.key || p.name] || []);
+    h += `<section class="pian" id="p-${encodeURIComponent(p.name)}">
+      <h2>${esc(p.name)}</h2>
+      <div class="meta"><span>${p.sys}系</span><span>${p.count} 方</span>
+      ${p.start ? `<span>页 ${esc(p.start)}${p.end && p.end !== p.start ? '–' + esc(p.end) : ''}</span>` : ''}
+      ${pn.length ? `<span>注疏 ${pn.length} 条</span>` : ''}</div>`;
+    if (pn.length){
+      h += `<details class="note"><summary>本篇注疏 ${pn.length} 条</summary><ol>` +
+        pn.map(n => `<li><span class="tag">${esc(n.type)}</span><span class="kw">${esc(n.kw)}</span> ${esc(n.text)} <span class="tag">${esc(n.page)}</span></li>`).join('') +
+        `</ol></details>`;
+    }
+    fl.forEach(f => h += cardFang(f));
+    h += `</section>`;
+  });
+  // 无方之篇（卷一六经条文、卷首两序、卷末脉法、附录、跋）：只挂注疏
+  if (!q) {
+    const have = new Set(D.pians.map(p => p.key || p.name));
+    const orphans = Object.keys(notesByPian).filter(k => k && !have.has(k));
+    orphans.sort();
+    orphans.forEach(k => {
+      const ns = notesByPian[k];
+      h += `<section class="pian"><h2>${esc(ns[0].sec.split('／')[0])}</h2>
+        <div class="meta"><span>无独立方条</span><span>注疏 ${ns.length} 条</span></div>
+        <details class="note" open><summary>注疏 ${ns.length} 条</summary><ol>` +
+        ns.map(n => `<li><span class="tag">${esc(n.type)}</span><span class="kw">${esc(n.kw)}</span> ${esc(n.text)} <span class="tag">${esc(n.page)}</span></li>`).join('') +
+        `</ol></details></section>`;
+    });
+  }
+  $('#book').innerHTML = h || `<p class="hint" style="margin:40px 0">没有匹配的方。换个词试试。</p>`;
+}
+
+function cardFang(f){
+  const herbs = (f.zu || '').split(/[　\s]+/).map(s => s.replace(/[（(].*?[)）]/g, '')).filter(s => s && s.length <= 6);
+  const chips = herbs.map(x => `<span class="herb" title="${esc((herbMap[x] || {})['归一用字（已采用）'] || '')}">${esc(x)}</span>`).join('');
+  const yw = (yiwenByFang[f.id] || []);
+  const fn = (notesByFang[f.id] || []).filter(n => !(notesByPian[(D.pians.find(x=>x.name===f.pian)||{}).key || f.pian] || []).includes(n));
+  return `<article class="fang">
+    <h3>${esc(f.name)}<span class="id">${esc(f.id)} · 页 ${esc(f.page)} · ${esc(f.sys)}系</span></h3>
+    ${f.zhu ? `<div class="zhu">${esc(f.zhu)}</div>` : ''}
+    ${chips ? `<div class="herbs">${chips}</div>` : ''}
+    ${f.zu ? `<div class="zu">${esc(f.zu)}</div>` : ''}
+    ${f.jian ? `<div class="jian">${esc(f.jian)}</div>` : ''}
+    ${f.bz ? `<div class="block"><b>按</b>${esc(f.bz)}</div>` : ''}
+    ${yw.map(y => `<div class="yiwen"><b>异文</b>${esc(y.char)}：甲本「${esc(y.a)}」／乙本「${esc(y.b)}」；${esc(y.how)}。${esc(y.text)}${y.doubt ? '（存疑：' + esc(y.doubt) + '）' : ''}</div>`).join('')}
+    ${fn.length ? `<details class="note"><summary>此方注疏 ${fn.length} 条</summary><ol>${fn.map(n => `<li><span class="tag">${esc(n.type)}</span>${esc(n.text)}</li>`).join('')}</ol></details>` : ''}
+  </article>`;
+}
+
+/* ---------- 视图：同方对照 ---------- */
+function renderCmp(){
+  let h = `<h2 style="font-size:22px;margin:30px 0 6px">同方候选</h2>
+  <p class="hint">两系对照只登记候选，不判同源。判据：药名重合、分量、煎法；「铁证」仅表示药名与分量全同。</p>
+  <table><thead><tr><th>六经系</th><th>篇/页</th><th>五脏系</th><th>篇/页</th><th>类型</th><th>判定</th></tr></thead><tbody>`;
+  D.cmp_name.forEach(r => {
+    h += `<tr><td>${esc(r['六经系方名'])}</td><td class="hint">${esc(r['六经系篇'])} p${esc(r['六经系页'])}</td>
+      <td>${esc(r['五脏系方名'])}</td><td class="hint">${esc(r['五脏系篇'])} p${esc(r['五脏系页'])}</td>
+      <td>${esc(r['匹配类型'])}</td><td>${esc(r['判定'])}</td></tr>`;
+  });
+  h += `</tbody></table>
+
+  <h2 style="font-size:22px;margin:34px 0 6px">方文对照明细</h2>
+  <p class="hint">药名重合率、症状重合率、煎法是否同、分量是否同。</p>
+  <table><thead><tr><th>五脏系方</th><th>六经系方</th><th>药名</th><th>症状</th><th>煎法</th><th>分量</th><th>判定</th></tr></thead><tbody>`;
+  D.cmp_text.forEach(r => {
+    h += `<tr><td>${esc(r['五脏_方'])}</td><td>${esc(r['六经_方'])}</td>
+      <td>${esc(r['药名'])}</td><td>${esc(r['症状'])}</td><td>${esc(r['煎法'])}</td>
+      <td>${esc(r['分量明细'])}</td><td>${esc(r['判定'])}</td></tr>`;
+  });
+  h += `</tbody></table>
+
+  <h2 style="font-size:22px;margin:34px 0 6px">十二神方五书对照（张大昌拟补）</h2>
+  <p class="hint">张大昌拟构的 24 方与传世五书对照；「有对照书数」为 0 者五书皆无，属自拟。</p>
+  <table><thead><tr><th>神方</th><th>伤寒论</th><th>金匮</th><th>千金</th><th>外台</th><th>辅行诀</th><th>对照数</th></tr></thead><tbody>`;
+  D.shen.forEach(r => {
+    h += `<tr><td><b>${esc(r['十二神方'])}</b></td><td>${esc(r['伤寒论'])}</td><td>${esc(r['金匮要略'])}</td>
+      <td>${esc(r['千金方'])}</td><td>${esc(r['外台秘要'])}</td><td>${esc(r['辅行诀'])}</td>
+      <td class="${r['有对照书数'] === '0' ? 't-off' : 't-on'}">${esc(r['有对照书数'])}</td></tr>`;
+  });
+  h += `</tbody></table>`;
+  $('#toc').innerHTML = `<h4>本页</h4>
+    <a href="#" onclick="return false">同方候选 ${D.cmp_name.length}</a>
+    <a href="#" onclick="return false">方文明细 ${D.cmp_text.length}</a>
+    <a href="#" onclick="return false">十二神方 ${D.shen.length}</a>`;
+  $('#main').innerHTML = h;
+}
+
+/* ---------- 视图：注疏 ---------- */
+function renderNotes(){
+  $('#toc').innerHTML = `<h4>注疏</h4><div class="hint" style="padding:4px 0">按书筛选，或直接搜原文。</div>`;
+  $('#main').innerHTML = `<h2 style="font-size:22px;margin:30px 0 6px">注疏摘录</h2>
+    <p class="hint">只记录注家说了什么，不判其正误。来源：《汤液经钩考》2012 学苑本、考次汤液经、敦煌古医籍考释。</p>
+    <div class="toolbar">
+      <select id="nbk"><option value="">全部书</option></select>
+      <input type="search" id="nq" placeholder="搜注疏原文、关键词…">
+      <span class="hint" id="ncount"></span>
+    </div>
+    <div id="nlist"></div>`;
+  const books = [...new Set(D.notes.map(n => n.book))];
+  $('#nbk').innerHTML = `<option value="">全部书（${D.notes.length}）</option>` +
+    books.map(b => `<option value="${esc(b)}">${esc(b)}（${D.notes.filter(n => n.book === b).length}）</option>`).join('');
+  const draw = () => {
+    const b = $('#nbk').value, q = $('#nq').value.trim();
+    let ns = D.notes.filter(n => (!b || n.book === b) && (!q || (n.text + n.kw + n.sec).includes(q)));
+    $('#ncount').textContent = `${ns.length} 条`;
+    $('#nlist').innerHTML = ns.slice(0, 600).map(n =>
+      `<div class="block"><span class="tag">${esc(n.type)}</span><span class="kw">${esc(n.kw)}</span>
+       <span class="hint">${esc(n.sec)}　${esc(n.page)}</span><div>${esc(n.text)}</div>
+       ${n.doubt && n.doubt !== '无' ? `<div class="hint">存疑：${esc(n.doubt)}</div>` : ''}</div>`).join('')
+      || '<p class="hint">无匹配。</p>';
+  };
+  $('#nbk').onchange = draw; $('#nq').oninput = draw; draw();
+}
+
+/* ---------- 视图：药名 ---------- */
+function renderHerbs(){
+  $('#toc').innerHTML = `<h4>药名</h4><div class="hint" style="padding:4px 0">同组异名已合并；孙本正名仅参考。</div>`;
+  $('#main').innerHTML = `<h2 style="font-size:22px;margin:30px 0 6px">药名归一</h2>
+    <p class="hint">${D.herbs.length} 个方文用字，覆盖组成词次 ${D.herbs.reduce((a, b) => a + (+b['出现次数'] || 0), 0)}。第 4 列为项目已采用口径，第 6 列为孙星衍辑本正名（未采用，仅供检索）。</p>
+    <div class="toolbar"><input type="search" id="hq" placeholder="搜药名…"></div>
+    <table><thead><tr><th>方文用字</th><th>次数</th><th>归一</th><th>同组</th><th>孙本正名（参考）</th><th>依据</th></tr></thead><tbody id="hbody"></tbody></table>`;
+  const draw = () => {
+    const q = $('#hq').value.trim();
+    $('#hbody').innerHTML = D.herbs.filter(h => !q || (h['方文用字'] + h['归一用字（已采用）']).includes(q))
+      .map(h => `<tr><td><b>${esc(h['方文用字'])}</b></td><td>${esc(h['出现次数'])}</td>
+        <td>${esc(h['归一用字（已采用）'])}</td><td class="${h['同组异名'] === '同组异名' ? 't-on' : 't-off'}">${esc(h['同组异名'])}</td>
+        <td class="hint">${esc(h['孙本正名（参考未采用）'] || '—')}</td><td class="hint">${esc(h['依据'])}</td></tr>`).join('');
+  };
+  $('#hq').oninput = draw; draw();
+}
+
+/* ---------- 视图：说明 ---------- */
+function renderAbout(){
+  $('#toc').innerHTML = `<h4>说明</h4>`;
+  $('#main').innerHTML = `<h2 style="font-size:22px;margin:30px 0 10px">这本读本是什么</h2>
+  <div style="font-size:15.5px">
+  <p>《汤液经》是《汉书·艺文志》著录、久已亡佚的经方书。本页把它今日能见的三部分摆在一起对读：</p>
+  <ul>
+    <li><b>五脏系（51 方）</b>——据《辅行诀脏腑用药法要》，敦煌卷子，托名陶弘景，学界多认为托名。</li>
+    <li><b>六经系（134 方）</b>——据杨绍伊《汤液经钩考》所辑，以《伤寒论》回改，按六经编排，是辑者的判断。</li>
+    <li><b>注疏</b>——2012 学苑本《钩考》的页脚训释与正文考订、2026 考次汤液经的重排校语、敦煌古医籍考释的按语。</li>
+  </ul>
+  <p><b>阅读时请注意三条</b>：</p>
+  <ol>
+    <li>这里没有任何一句是「汤液经原文」。所有文字都是辑佚或转录，出处见每方下的页码与注疏。</li>
+    <li>两系同名的方（大青龙、小青龙等）只登记为「同方候选」，<b>不等于同源</b>。判同源要引文或著录，不靠相似。</li>
+    <li>方文里的异文以「甲本／乙本」并记，不替你选一个。看哪本，自己看页影。</li>
+  </ol>
+  <p class="hint">数据：${D.fangs.length} 方 · ${D.pians.length} 篇 · ${D.notes.length} 条注疏 · ${D.yiwen.length} 条异文 · ${D.herbs.length} 个药名词。本页由 <code>08_tools/build_site.py</code> 自 <code>50_data/</code> 编译生成，手改无效。</p>
+  </div>`;
+}
+
+/* ---------- 切换 ---------- */
+const views = {read: renderRead, cmp: renderCmp, notes: renderNotes, herbs: renderHerbs, about: renderAbout};
+document.querySelectorAll('.tab').forEach(b => b.onclick = () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('on'));
+  b.classList.add('on');
+  views[b.dataset.view]();
+  window.scrollTo({top: 0});
+});
+renderRead();
+</script>
+</body>
+</html>
