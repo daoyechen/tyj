@@ -27,6 +27,7 @@ import re
 import sys
 
 COLS = ["印刷页", "类型", "篇／方", "原文", "关键词", "存疑"]
+COLS7 = ["印刷页", "类型", "篇／方", "原文", "简体", "关键词", "存疑"]  # 双记：原文＋简体
 TYPES = {"A考订", "B训释"}
 KEYWORDS = {"错简", "改属", "条属", "补脱", "改字", "篇旨",
             "命名", "字音", "字义", "字形", "名物", "通假"}
@@ -102,8 +103,10 @@ def main():
         return report(a)
 
     head = [h.strip() for h in rows[0]]
-    if head != COLS:
-        p1(f"表头不符。应为 {COLS}，实为 {head}")
+    if head not in (COLS, COLS7):
+        p1(f"表头不符。应为 {COLS} 或 {COLS7}，实为 {head}")
+    dual = (head == COLS7)
+    COLS_U = COLS7 if dual else COLS
 
     body = [r for r in rows[1:] if any((c or "").strip() for c in r)]
     if not body and not a.allow_empty:
@@ -120,10 +123,16 @@ def main():
 
     seen = {}
     for i, r in enumerate(body, start=2):
-        if len(r) != len(COLS):
-            p1(f"第{i}行 列数 {len(r)}，应为 {len(COLS)}")
+        if len(r) != len(COLS_U):
+            p1(f"第{i}行 列数 {len(r)}，应为 {len(COLS_U)}")
             continue
-        page, typ, where, text_c, kw, doubt = [c.strip() for c in r]
+        c = [x.strip() for x in r]
+        if dual:
+            page, typ, where, text_c, simp, kw, doubt = c
+            if not simp:
+                p2(f"第{i}行 简体列空（双记形态须填检索键，填不出写「转写待核」）")
+        else:
+            page, typ, where, text_c, kw, doubt = c; simp = None
         loc = f"第{i}行"
 
         # 类型
@@ -176,8 +185,8 @@ def main():
             else:
                 seen[key] = i
 
-    nA = sum(1 for r in body if len(r) == len(COLS) and r[1].strip() == "A考订")
-    nB = sum(1 for r in body if len(r) == len(COLS) and r[1].strip() == "B训释")
+    nA = sum(1 for r in body if len(r) == len(COLS_U) and r[1].strip() == "A考订")
+    nB = sum(1 for r in body if len(r) == len(COLS_U) and r[1].strip() == "B训释")
     print(f"数据行 {len(body)} 条：A考订 {nA}、B训释 {nB}")
     return report(a)
 
